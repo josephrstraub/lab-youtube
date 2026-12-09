@@ -1,12 +1,13 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Privacy policy – Quiet Rooms uploader</title>
+<title>Privacy policy – Lab YouTube</title>
 <h1>Privacy policy</h1>
-<p>Quiet Rooms uploader is a personal command-line tool.</p>
+<p>Lab YouTube is a personal command-line tool.</p>
 <ul>
-<li>It asks only for permission to upload to the signed-in YouTube channel (the <code>youtube.upload</code> scope), and uses it to upload videos and their thumbnails.</li>
-<li>The access token is stored only on the computer that runs the tool.</li>
-<li>No data is collected, sold or shared. There is no server.</li>
+<li>It asks for permission to upload to the signed-in YouTube channel (<code>youtube.upload</code>), and uses it to upload videos and their thumbnails.</li>
+<li>It asks separately for read-only access to the channel and its analytics (<code>youtube.readonly</code> and <code>yt-analytics.readonly</code>), and uses it to show the owner a private dashboard.</li>
+<li>Access tokens are stored in the owner's private AWS account (uploads) and on the owner's computer (stats).</li>
+<li>No data is collected from anyone else, and none is sold or shared.</li>
 <li>Uploads go through YouTube API Services, so the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a> apply.</li>
 <li>You can revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 </ul>
